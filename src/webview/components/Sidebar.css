@@ -1,0 +1,77 @@
+.sidebar {
+    width: 250px;
+    border-right: 1px solid var(--vscode-panel-border);
+    background-color: var(--vscode-sideBar-background);
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    padding: 10px;
+    background-color: var(--vscode-sideBarSectionHeader-background);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 11px;
+    font-weight: bold;
+    color: var(--vscode-sideBarSectionHeader-foreground);
+}
+
+.table-search {
+    background-color: var(--vscode-input-background);
+    color: var(--vscode-input-foreground);
+    border: 1px solid var(--vscode-input-border);
+    padding: 4px;
+    font-size: 12px;
+}
+
+.query-btn {
+    background: none;
+    border: 1px solid var(--vscode-button-border, transparent);
+    color: var(--vscode-button-foreground);
+    background-color: var(--vscode-button-background);
+    cursor: pointer;
+    font-size: 10px;
+    padding: 2px 6px;
+    border-radius: 2px;
+}
+
+.query-btn:hover {
+    background-color: var(--vscode-button-hoverBackground);
+}
+
+.table-list {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.table-item {
+    padding: 4px 10px;
+    cursor: pointer;
+    color: var(--vscode-sideBar-foreground);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+}
+
+.table-item:hover {
+    background-color: var(--vscode-list-hoverBackground);
+    color: var(--vscode-list-hoverForeground);
+}
+
+.table-item.active {
+    background-color: var(--vscode-list-activeSelectionBackground);
+    color: var(--vscode-list-activeSelectionForeground);
+}
+
+.icon-table {
+    font-size: 14px;
+    opacity: 0.8;
+}
