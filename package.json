@@ -3,6 +3,17 @@
   "displayName": "SQLite Viewer",
   "description": "A proper SQLite viewer for VS Code",
   "version": "0.0.1",
+  "publisher": "pradip-osp",
+  "author": "Pradip Parajuli",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pradip-osp/sqlite-viewer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pradip-osp/sqlite-viewer/issues"
+  },
+  "homepage": "https://github.com/pradip-osp/sqlite-viewer#readme",
   "engines": {
     "vscode": "^1.74.0"
   },
