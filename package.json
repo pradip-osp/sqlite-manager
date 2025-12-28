@@ -4,7 +4,7 @@
   "description": "A proper SQLite manager for VS Code",
   "version": "0.0.1",
   "icon": "logo.png",
-  "publisher": "pradip-osp",
+  "publisher": "pradipparajuli",
   "author": "Pradip Parajuli",
   "license": "MIT",
   "repository": {
