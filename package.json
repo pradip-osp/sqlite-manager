@@ -1,19 +1,20 @@
 {
-  "name": "sqlite-viewer",
-  "displayName": "SQLite Viewer",
-  "description": "A proper SQLite viewer for VS Code",
+  "name": "sqlite-manager",
+  "displayName": "SQLite Manager",
+  "description": "A proper SQLite manager for VS Code",
   "version": "0.0.1",
+  "icon": "logo.png",
   "publisher": "pradip-osp",
   "author": "Pradip Parajuli",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/pradip-osp/sqlite-viewer.git"
+    "url": "https://github.com/pradip-osp/sqlite-manager.git"
   },
   "bugs": {
-    "url": "https://github.com/pradip-osp/sqlite-viewer/issues"
+    "url": "https://github.com/pradip-osp/sqlite-manager/issues"
   },
-  "homepage": "https://github.com/pradip-osp/sqlite-viewer#readme",
+  "homepage": "https://github.com/pradip-osp/sqlite-manager#readme",
   "engines": {
     "vscode": "^1.74.0"
   },
@@ -25,8 +26,8 @@
   "contributes": {
     "customEditors": [
       {
-        "viewType": "sqlite-viewer.editor",
-        "displayName": "SQLite Viewer",
+        "viewType": "sqlite-manager.editor",
+        "displayName": "SQLite Manager",
         "selector": [
           {
             "filenamePattern": "*.db"

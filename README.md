@@ -1,6 +1,6 @@
-# SQLite Viewer for VS Code
+# SQLite Manager for VS Code
 
-A proper SQLite viewer for VS Code.
+A proper SQLite manager for VS Code.
 
 ## Features
 
@@ -14,7 +14,7 @@ A proper SQLite viewer for VS Code.
 ## Usage
 
 1. Open a `.db`, `.sqlite`, or `.sqlite3` file in VS Code.
-2. The viewer will open automatically.
+2. The manager will open automatically.
 3. Use the sidebar to switch tables.
 4. Click "SQL" in the sidebar to run custom queries.
 

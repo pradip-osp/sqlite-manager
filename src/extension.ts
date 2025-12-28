@@ -14,7 +14,7 @@ class SQLiteEditorProvider implements vscode.CustomEditorProvider {
         return providerRegistration;
     }
 
-    private static readonly viewType = 'sqlite-viewer.editor';
+    private static readonly viewType = 'sqlite-manager.editor';
 
     constructor(
         private readonly context: vscode.ExtensionContext
